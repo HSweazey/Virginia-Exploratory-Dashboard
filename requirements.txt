@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+gunicorn
+plotly
+dash
+dash-bootstrap-components
