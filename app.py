@@ -21,7 +21,7 @@ url = 'https://raw.githubusercontent.com/plotly/datasets/master/geojson-counties
 r = requests.get(url)
 geojson = r.json()
 
-external_stylesheets = [dbc.themes.VAPOR]
+external_stylesheets = [dbc.themes.MATERIA]
 
 # Initialize the dashboard
 app = dash.Dash(__name__, external_stylesheets=external_stylesheets)
